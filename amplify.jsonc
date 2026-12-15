@@ -1,4 +1,5 @@
 {
+  "name": "samatvam-by-shalini",
   "deploy": {
     "install": "npm install",
     "build": "npm run build",
