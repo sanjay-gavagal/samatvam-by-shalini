@@ -1,0 +1,7 @@
+{
+  "deploy": {
+    "install": "npm install",
+    "build": "npm run build",
+    "output_directory": "public"
+  }
+}
